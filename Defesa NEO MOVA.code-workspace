@@ -1,0 +1,17 @@
+{
+  "folders": [
+    {
+      "name": "Defesa do NEO MOVA",
+      "path": "defesa-presencial"
+    }
+  ],
+  "settings": {
+    "editor.wordWrap": "on",
+    "editor.minimap.enabled": false,
+    "breadcrumbs.enabled": true,
+    "workbench.startupEditor": "none",
+    "files.associations": {
+      "*.ino": "cpp"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+/home/gabrielhenri/projects/NEO-MOVA/firmware/neo_mova/neo_mova.ino: In function 'void setup()':
+/home/gabrielhenri/.arduino15/packages/esp32/tools/esp32-libs/3.3.12/include/esp_http_server/include/esp_http_server.h:117:18: error: invalid conversion from 'int' to 'httpd_method_t' {aka 'http_method'} [-fpermissive]
+  117 | #define HTTP_ANY INT_MAX
+      |                  ^~~~~~~
+      |                  |
+      |                  int
+/home/gabrielhenri/projects/NEO-MOVA/firmware/neo_mova/neo_mova.ino:140:45: note: in expansion of macro 'HTTP_ANY'
+  140 |  httpd_uri_t uri={};uri.uri="/*";uri.method=HTTP_ANY;uri.handler=tratar;
+      |                                             ^~~~~~~~
+
+Used library Version Path
+WiFi         3.3.12  /home/gabrielhenri/.arduino15/packages/esp32/hardware/esp32/3.3.12/libraries/WiFi
+Networking   3.3.12  /home/gabrielhenri/.arduino15/packages/esp32/hardware/esp32/3.3.12/libraries/Network
+
+Used platform Version Path
+esp32:esp32   3.3.12  /home/gabrielhenri/.arduino15/packages/esp32/hardware/esp32/3.3.12
+Error during build: exit status 1

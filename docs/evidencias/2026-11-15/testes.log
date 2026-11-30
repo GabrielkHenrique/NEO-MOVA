@@ -1,0 +1,30 @@
+✔ estado exige origem real e campos válidos (3.940418ms)
+✔ quadro verifica tamanho, formato, boot e sequência (96.00473ms)
+✔ HTTP retorna erro sem inventar confirmação (8.246696ms)
+✔ requisição consome corpo e desabilita cache (1.439605ms)
+✔ timeout aborta também leitura do corpo (2500.785404ms)
+✔ página inicia, move, pausa, falha e exporta com origem simulada (25.163139ms)
+✔ teclado funciona, campos não são interceptados e perder foco pausa (17.080894ms)
+✔ início por espaço atualiza a página imediatamente e retomar devolve foco (4.486687ms)
+✔ mudar foco para um controle libera uma seta que estava pressionada (28.639511ms)
+✔ sensor tem estado independente e região viva não repete texto sem mudança (15.818668ms)
+✔ distância controla extremos e leitura inválida congela física (6.06216ms)
+✔ passo fixo independe do agrupamento de quadros (8.363105ms)
+✔ paredes refletem a bola e disparam pulso do LED (2.056803ms)
+✔ raquete rebate por cima, varia ângulo e não rebate por baixo (0.74375ms)
+✔ bloco destruído pontua uma vez e último bloco encerra (0.831103ms)
+✔ perder três bolas encerra, reiniciar repõe blocos e vidas (0.632817ms)
+✔ pausa, início duplicado, LED manual e retomada (0.923147ms)
+✔ buffer limitado identifica simulação e custo conta verificações reais (1.661173ms)
+✔ quadro de 2 bits tem tamanho exato, bola e blocos desenhados (4.671574ms)
+✔ renderização não altera regras e posições fora da tela são recortadas (1.523549ms)
+ℹ tests 20
+ℹ suites 0
+ℹ pass 20
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2733.623671
+11 grupos nativos aprovados (motor, logs, tempo e rasterizador).
+Quadro C++ inicial idêntico byte a byte à referência JavaScript.

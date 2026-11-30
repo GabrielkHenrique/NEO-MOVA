@@ -1,0 +1,178 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>NEO MOVA — Guia completo</title><style>
+@page {size:A4;margin:19mm 17mm 19mm 17mm}
+*{box-sizing:border-box}body{font-family:Arial,sans-serif;font-size:10pt;line-height:1.4;color:#24322e;margin:0}
+h1{font-size:48pt;letter-spacing:-2pt;color:#163e31;margin:25mm 0 10mm}h2{font-size:23pt;line-height:1.2;color:#163e31;border-top:3pt solid #d7a14c;padding-top:7mm;margin:0 0 7mm;break-before:page}h3{font-size:12.5pt;color:#163e31;margin:7mm 0 3mm;break-after:avoid}h3+p{break-after:avoid}p{margin:0 0 3mm;orphans:3;widows:3}a{color:#245d4a;text-decoration:none}strong{color:#163e31}pre{font:8.4pt/1.5 monospace;background:#f0f4f1;padding:4mm;border-left:2pt solid #97b3a3;white-space:pre-wrap;overflow-wrap:anywhere;break-inside:avoid}code{font-size:8.6pt;overflow-wrap:anywhere}table{width:100%;border-collapse:collapse;margin:4mm 0 6mm;font-size:8.5pt;table-layout:fixed}th,td{border-bottom:1px solid #ccd8d0;padding:2mm;vertical-align:top;overflow-wrap:anywhere}th{background:#163e31;color:white;text-align:left}thead{display:table-header-group}tr{break-inside:avoid}li{margin-bottom:2mm}ul,ol{padding-left:6mm}.capa{padding-top:15mm;min-height:235mm}.capa p{font-size:12pt;margin-bottom:7mm}.capa p:first-of-type{font-size:20pt;line-height:1.4}.capa p:last-child{font-size:10pt;color:#53635b}.toc ul{list-style:none;padding:0}.toc li{font-size:12pt;padding:3mm 0;border-bottom:1px solid #dce5df}nav{break-after:page}nav h2{break-before:page}figure{break-inside:avoid;margin:8mm 0}img{max-width:100%;max-height:185mm;object-fit:contain}figcaption{font-size:9pt;color:#53635b}
+</style></head><body><section class="capa"><h1 id="neo-mova-pipo-arquitetura-e-requisitos-do-tde">NEO MOVA — Pipo, arquitetura e requisitos do TDE</h1>
+<p><strong>Guia de apresentação • 19 de novembro de 2026</strong><br />
+Projeto: <strong>Pipo: Entrega Gelada</strong>, cliente Web servido pelo ESP32.</p>
+<p>Este guia segue o regulamento local em <a href="TDE01-regulamento-tde.pdf">TDE01-regulamento-tde.pdf</a>. Ele pede o ESP32 como servidor de rede, sensor, atuador, protocolo e interface cliente que consulta dados, envia comandos e mostra estado. A interface pode ser Web, Mobile ou Terminal; o TDE não exige que o motor do jogo esteja no ESP32.</p>
+<p><strong>Decisão de arquitetura:</strong> manter o jogo Pipo original no navegador preserva suas regras e experiência. O ESP32 cria o Wi-Fi, hospeda a página/API, lê o HC-SR04 e comanda o LED. A versão anterior que duplicava regras e desenho em C++ foi substituída; registro arquivado em <code>docs/evidencias/2026-11-19-migracao-pipo/experimento-nativo/</code>.</p>
+</section><nav><h2>Conteúdo</h2><div class="toc">
+<ul>
+<li><a href="#1-o-jogo-pipo">1. O jogo Pipo</a></li>
+<li><a href="#2-arquitetura">2. Arquitetura</a></li>
+<li><a href="#3-fluxo-de-inicializacao-e-servidor">3. Fluxo de inicialização e servidor</a></li>
+<li><a href="#4-rotas">4. Rotas</a></li>
+<li><a href="#5-relacao-com-os-requisitos">5. Relação com os requisitos</a></li>
+<li><a href="#6-demonstracao-recomendada">6. Demonstração recomendada</a></li>
+<li><a href="#7-limites-do-esp32">7. Limites do ESP32</a></li>
+<li><a href="#8-compilar-gravar-e-verificar">8. Compilar, gravar e verificar</a></li>
+<li><a href="#9-perguntas-provaveis">9. Perguntas prováveis</a></li>
+<li><a href="#10-divisao-sugerida-para-cinco-pessoas">10. Divisão sugerida para cinco pessoas</a></li>
+<li><a href="#referencias-do-projeto">Referências do projeto</a></li>
+</ul>
+</div>
+</nav><h2 id="1-o-jogo-pipo">1. O jogo Pipo</h2>
+<p>Pipo é uma aventura pixel art de entrega no gelo, com um pinguim, três rotas/biomas e eventos especiais. A pessoa joga usando uma perna: levantá-la permite voar/pular e superar desafios; abaixá-la permite descansar e recolher peixes. A página original contém menu, treino, modos Calmo/Normal/Desafio de Força, descanso, desafios longos, chapéus, áudio, tela cheia/CRT e métricas de gameplay.</p>
+<p>O controle físico usa o HC-SR04 apontado para a perna. A página recebe distância em milímetros via <code>/api/sensor</code> e entrega amostras a <code>window.pipoSensor(mm)</code>. O jogo filtra amostras e classifica a perna com histerese; entrada inválida não é interpretada como movimento válido. A prévia aberta localmente usa sensor simulado, então não prova hardware.</p>
+<p>As métricas exportadas pelo próprio jogo incluem modo/fase, pontuação, recorde, transições, desafios, combos e dados de interação. São métricas de software, não avaliação clínica, força, ângulo ou calorias.</p>
+<p><img alt="Captura ilustrativa de uma partida do Pipo" src="evidencias/2026-11-19-pipo/pipo-gameplay-local.png" /></p>
+<p>Esta captura é uma prévia local da mesma página original; o painel identifica que o sensor está simulado. Ela ilustra o jogo, mas não é evidência de uma partida controlada pelo sensor conectado ao ESP32.</p>
+<h2 id="2-arquitetura">2. Arquitetura</h2>
+<pre><code class="language-text">HC-SR04 ──&gt; ESP32 (leitura + SoftAP + servidor HTTP + estado GPIO)
+                                  ↕ HTTP na rede local
+                       Navegador cliente: Pipo Web original
+                       regras + Canvas + áudio + métricas de jogo
+                                  └── POST /api/led ──&gt; LED/GPIO
+</code></pre>
+<ul>
+<li><strong>Servidor:</strong> ESP32, HTTP porta 80, IP usual <code>192.168.4.1</code>.</li>
+<li><strong>Cliente:</strong> navegador do telefone/computador, normalmente outro IP da faixa <code>192.168.4.x</code>.</li>
+<li><strong>Sensor:</strong> HC-SR04; aquisição ocorre no firmware independentemente de pedidos.</li>
+<li><strong>Atuador:</strong> LED configurado no GPIO2; o servidor recebe comando e escreve a saída.</li>
+<li><strong>Aplicação:</strong> HTML/JS do Pipo em <code>pipo-entrega-gelada-final.html</code>, embarcado em <code>pagina.h</code>.</li>
+</ul>
+<h2 id="3-fluxo-de-inicializacao-e-servidor">3. Fluxo de inicialização e servidor</h2>
+<ol>
+<li><code>setup()</code> abre Serial, configura GPIO, cria mutex e liga interrupção do ECHO.</li>
+<li>Monta SPIFFS para o áudio e inicia <code>WiFi.softAP(AP_NOME, AP_SENHA)</code>.</li>
+<li>Inicia <code>httpd_start()</code> na porta 80 e registra a rota curinga com <code>httpd_register_uri_handler()</code>.</li>
+<li>O Serial imprime chip, boot ID, SSID e URL do servidor.</li>
+<li>O navegador conecta ao AP e inicia requisições HTTP; o ESP32 responde.</li>
+<li>O <code>loop()</code> dispara o TRIG, captura o pulso ECHO e atualiza leitura/LED sem depender do navegador.</li>
+</ol>
+<p>O AP do ESP32 é <code>NEO-MOVA</code>, com senha de demonstração em <code>firmware/neo_mova/config.h</code>. O telefone/computador obtém do DHCP um endereço cliente separado. Não precisa haver internet nem servidor local de Python/Node.</p>
+<h2 id="4-rotas">4. Rotas</h2>
+<table>
+<thead>
+<tr>
+<th>Método/rota</th>
+<th>Papel</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>GET /</code></td>
+<td>Entrega a página do Pipo embarcada no firmware.</td>
+</tr>
+<tr>
+<td><code>GET /api/sensor</code></td>
+<td>Validade, distância, perna classificada e idade da amostra.</td>
+</tr>
+<tr>
+<td><code>GET /api/status</code></td>
+<td>Origem/boot/uptime, estado do sensor/LED e métricas ESP32.</td>
+</tr>
+<tr>
+<td><code>POST /api/led</code></td>
+<td><code>ligar</code>, <code>desligar</code> ou <code>automatico</code>.</td>
+</tr>
+<tr>
+<td><code>GET /audio.ogg</code></td>
+<td>Música Ogg/Opus armazenada na SPIFFS.</td>
+</tr>
+</tbody>
+</table>
+<p>Todas as rotas são locais à rede de demonstração. Não há TLS/autenticação; não expor à internet. <code>led.ligado</code> representa o nível de GPIO aplicado, não sensor de luz que comprove LED instalado.</p>
+<h2 id="5-relacao-com-os-requisitos">5. Relação com os requisitos</h2>
+<table>
+<thead>
+<tr>
+<th>Regulamento</th>
+<th>Como demonstrar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>§4.1 ESP32/Wi-Fi</td>
+<td>Placa cria <code>NEO-MOVA</code> e imprime o endereço no Serial.</td>
+</tr>
+<tr>
+<td>§4.2 sensor e atuador</td>
+<td>Leitura HC-SR04 em <code>/api/sensor</code>; POST LED e inspeção visual.</td>
+</tr>
+<tr>
+<td>§4.3 ESP32 servidor</td>
+<td>Firmware chama <code>WiFi.softAP</code>, <code>httpd_start</code> e atende clientes externos.</td>
+</tr>
+<tr>
+<td>§4.4 protocolo</td>
+<td>DevTools mostra GET/POST HTTP para <code>192.168.4.1</code>.</td>
+</tr>
+<tr>
+<td>§4.5.1 consultar sensor</td>
+<td>Mostrar distância/validade mudando com alvo/perna.</td>
+</tr>
+<tr>
+<td>§4.5.2 comandar atuador</td>
+<td>POST <code>/api/led</code>; conferir status e LED físico.</td>
+</tr>
+<tr>
+<td>§4.5.3 visualizar estado</td>
+<td>Painel mostra cliente/servidor, sensor e atuador.</td>
+</tr>
+<tr>
+<td>Etapa 3 cliente</td>
+<td>Pipo Web é cliente real conectado à API do ESP32.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="6-demonstracao-recomendada">6. Demonstração recomendada</h2>
+<ol>
+<li>Ligar placa e conectar notebook/celular ao AP <code>NEO-MOVA</code>.</li>
+<li>Abrir <code>http://192.168.4.1/</code>; mostrar que a página vem do ESP32.</li>
+<li>Apresentar rapidamente menu e uma partida do Pipo.</li>
+<li>Abrir DevTools → Network; apontar host, método, rota e resposta.</li>
+<li>Mover perna/alvo e demonstrar <code>valido:true</code> com distância mudando.</li>
+<li>Enviar ligar/desligar LED; mostrar POST, JSON e LED físico.</li>
+<li>Exportar métricas de gameplay; comparar com telemetria do ESP32.</li>
+</ol>
+<p>O último teste sem alvo teve resposta inválida, que é correta quando não há eco. A equipe relata validação física anterior; para a banca, anexar um novo registro com alvo/perna no campo de visão. Confirmar também o LED montado.</p>
+<p><img alt="Captura da página Pipo carregada do ESP32, com painel de conexão e telemetria" src="evidencias/2026-11-19-tde-web/pipo-web-esp32.png" /></p>
+<p>Esta captura mostra o menu e o painel de bancada; não é uma partida em andamento. Resultados, arquivos e limites do ensaio estão no <a href="evidencias/2026-11-19-tde-web/MANIFESTO.md">manifesto de evidências</a>.</p>
+<h2 id="7-limites-do-esp32">7. Limites do ESP32</h2>
+<p>Alvo registrado: ESP32-D0WD-V3 rev. 3.1, flash física 4 MB, sem PSRAM identificada. O firmware voltou a ser um servidor leve: não contém renderer, motor Pipo nem framebuffer. Build com Arduino-ESP32 3.3.12/FQBN <code>esp32:esp32:esp32</code>: <strong>1.070.836 bytes</strong> (81% da partição de app de 1.310.720 bytes) e <strong>46.280 bytes globais</strong> (14% da RAM estática indicada). Sobram 281.400 bytes no relatório estático; esse valor não é heap operacional.</p>
+<p>Uma consulta real de heap durante o ensaio deve ser registrada em <code>docs/evidencias/2026-11-19-tde-web/</code>. Os números de flash/RAM não medem percentual de CPU. A Etapa 3 ainda pede stress e tratamento de falhas; executar com cliente ativo, sensor válido, outra consulta concorrente e reconexão.</p>
+<h2 id="8-compilar-gravar-e-verificar">8. Compilar, gravar e verificar</h2>
+<pre><code class="language-bash">cd /home/gabrielhenri/projects/NEO-MOVA
+bash scripts/testar.sh
+bash scripts/compilar.sh --output-dir /tmp/neo-mova-build
+arduino-cli upload --fqbn esp32:esp32:esp32 --port /dev/ttyUSB0 \
+  --upload-property upload.speed=115200 --input-dir /tmp/neo-mova-build firmware/neo_mova
+python3 scripts/verificar-pipo-placa.py
+</code></pre>
+<p><code>scripts/gerar-pagina.py</code> gera <code>firmware/neo_mova/pagina.h</code> a partir do HTML original. Não editar o cabeçalho manualmente. A gravação pressupõe que porta/placa foram identificadas corretamente.</p>
+<h2 id="9-perguntas-provaveis">9. Perguntas prováveis</h2>
+<p><strong>O TDE manda o jogo ser Web?</strong> Não exclusivamente: seção 2.2 e rubrica permitem Web, Mobile ou Terminal. Escolhemos Web. O requisito é a aplicação cliente conectada ao servidor ESP32.</p>
+<p><strong>Por que as regras do jogo não estão no ESP32?</strong> O regulamento não exige isso. A placa cumpre a parte de servidor, sensor, atuador e API. O Pipo original permanece no cliente para preservar a experiência e evitar manter duas regras diferentes.</p>
+<p><strong>Como provam que o ESP32 é servidor?</strong> Mostrar <code>WiFi.softAP</code>, <code>httpd_start</code>, SSID/IP do Serial e GET/POST no DevTools. Desligar o servidor local no computador; o navegador continua carregando a página do IP da placa.</p>
+<p><strong>O que ocorre sem sensor válido?</strong> A API reporta inválido/distância <code>null</code>; a página não deve transformar falta de eco em movimento válido.</p>
+<p><strong>A métrica FPS representa CPU?</strong> Não. As métricas do jogo são geradas pelo Pipo no navegador; heap/amostras/uptime são medidos pelo firmware. Nenhum deles equivale a percentual exato de CPU.</p>
+<p><strong>O sistema está no limite?</strong> Não há essa evidência; o firmware atual é leve. Apresentar números de build e medições reais sem declarar saturação não medida.</p>
+<h2 id="10-divisao-sugerida-para-cinco-pessoas">10. Divisão sugerida para cinco pessoas</h2>
+<ol>
+<li>Problema, proposta e mecânicas do Pipo.</li>
+<li>Sensor, montagem, segurança elétrica e leitura.</li>
+<li>SoftAP, servidor, API, IP cliente/servidor.</li>
+<li>Cliente web, regras Pipo, Canvas, integração e métricas de jogo.</li>
+<li>Atuador, telemetria ESP32, testes, requisitos e pendências.</li>
+</ol>
+<p>Todos devem conseguir explicar o diagrama e as próprias contribuições reais. Completar nomes/RAs, URL GitHub e papéis com dados verdadeiros.</p>
+<h2 id="referencias-do-projeto">Referências do projeto</h2>
+<ul>
+<li><a href="AUDITORIA-TDE.md">Auditoria dos requisitos</a></li>
+<li><a href="API.md">Contrato HTTP</a></li>
+<li><a href="PIPO-APRESENTACAO.md">Roteiro de apresentação</a></li>
+<li><a href="HARDWARE.md">Configuração de hardware</a></li>
+<li><a href="evidencias/2026-11-19-tde-web/MANIFESTO.md">Evidências de bancada</a></li>
+</ul></body></html>

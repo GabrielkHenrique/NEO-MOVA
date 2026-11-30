@@ -1,0 +1,5 @@
+Comando: bash scripts/compilar.sh --output-dir /tmp/neo-mova-20261118-build
+FQBN: esp32:esp32:esp32
+Sketch uses 957544 bytes (73%) of program storage space. Maximum is 1310720 bytes.
+Global variables use 76920 bytes (23%) of dynamic memory, leaving 250760 bytes for local variables. Maximum is 327680 bytes.
+Resultado: exit 0. Resumo transcrito da execução.

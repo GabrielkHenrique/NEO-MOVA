@@ -1,0 +1,24 @@
+2026-11-15T22:44:47-03:00
+arduino-cli  Version: 1.5.1 Commit: 01f3d4f2b Date: 2026-06-05T10:22:17Z
+ID          Installed Latest Name
+arduino:avr 1.8.8     1.8.8  Arduino AVR Boards
+esp32:esp32 3.3.12    3.3.12 esp32
+
+Port         Protocol Type              Board Name FQBN Core
+/dev/ttyS4   serial   Serial Port       Unknown
+/dev/ttyUSB0 serial   Serial Port (USB) Unknown
+
+Chromium 155.0.8059.84 Arch Linux
+v26.12.0
+g++ (GCC) 16.2.1 20260810
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+Python 3.14.8
+Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+Bus 001 Device 002: ID 1bcf:0005 Sunplus Innovation Technology Inc. Optical Mouse
+Bus 001 Device 003: ID 04f2:b624 Chicony Electronics Co., Ltd Integrated Camera
+Bus 001 Device 004: ID 8087:0a2a Intel Corp. Bluetooth wireless interface
+Bus 001 Device 017: ID 10c4:ea60 Silicon Labs CP210x UART Bridge
+Bus 002 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub

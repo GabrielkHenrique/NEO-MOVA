@@ -1,0 +1,1759 @@
+{
+  "restauracao": true,
+  "amostras": [
+    {
+      "latencia_ms": 47.88459699921077,
+      "status": {
+        "versao": "neo-mova-1",
+        "origem": "ESP32",
+        "boot_id": "88e976014d6ecbdb",
+        "uptime_ms": 42749,
+        "sensor": {
+          "valido": false,
+          "distancia_cm": null,
+          "idade_ms": 12
+        },
+        "jogo": {
+          "fase": "pronto",
+          "pontos": 0,
+          "vidas": 3,
+          "combo": 0
+        },
+        "led": {
+          "modo": "automatico",
+          "ligado": false
+        },
+        "video": {
+          "sequencia": 1,
+          "formato": "indexed2-320x224-v1"
+        },
+        "metricas": {
+          "heap_livre": 176368,
+          "heap_minimo": 156696,
+          "passos": 0,
+          "passos_descartados": 0,
+          "quadros_gerados": 1,
+          "quadros_entregues": 1,
+          "falhas_envio": 0,
+          "fisica": {
+            "amostras": 42581,
+            "media_us": 0.4332448744745309,
+            "max_us": 22
+          },
+          "sensor": {
+            "amostras": 42581,
+            "media_us": 2.586129964068481,
+            "max_us": 43
+          },
+          "desenho": {
+            "amostras": 1,
+            "media_us": 2971,
+            "max_us": 2971
+          },
+          "http": {
+            "amostras": 3,
+            "media_us": 13981.333333333334,
+            "max_us": 20242
+          }
+        }
+      }
+    },
+    {
+      "latencia_ms": 26.878995999140898,
+      "status": {
+        "versao": "neo-mova-1",
+        "origem": "ESP32",
+        "boot_id": "88e976014d6ecbdb",
+        "uptime_ms": 43275,
+        "sensor": {
+          "valido": false,
+          "distancia_cm": null,
+          "idade_ms": 48
+        },
+        "jogo": {
+          "fase": "pronto",
+          "pontos": 0,
+          "vidas": 3,
+          "combo": 0
+        },
+        "led": {
+          "modo": "automatico",
+          "ligado": false
+        },
+        "video": {
+          "sequencia": 4,
+          "formato": "indexed2-320x224-v1"
+        },
+        "metricas": {
+          "heap_livre": 179452,
+          "heap_minimo": 155836,
+          "passos": 0,
+          "passos_descartados": 0,
+          "quadros_gerados": 4,
+          "quadros_entregues": 4,
+          "falhas_envio": 0,
+          "fisica": {
+            "amostras": 43078,
+            "media_us": 0.43604624170110035,
+            "max_us": 22
+          },
+          "sensor": {
+            "amostras": 43078,
+            "media_us": 2.5867496169738615,
+            "max_us": 43
+          },
+          "desenho": {
+            "amostras": 4,
+            "media_us": 2962,
+            "max_us": 2971
+          },
+          "http": {
+            "amostras": 7,
+            "media_us": 15352.714285714286,
+            "max_us": 20242
+          }
+        }
+      }
+    },
+    {
+      "latencia_ms": 33.83377200043469,
+      "status": {
+        "versao": "neo-mova-1",
+        "origem": "ESP32",
+        "boot_id": "88e976014d6ecbdb",
+        "uptime_ms": 43819,
+        "sensor": {
+          "valido": false,
+          "distancia_cm": null,
+          "idade_ms": 31
+        },
+        "jogo": {
+          "fase": "pronto",
+          "pontos": 0,
+          "vidas": 3,
+          "combo": 0
+        },
+        "led": {
+          "modo": "automatico",
+          "ligado": false
+        },
+        "video": {
+          "sequencia": 8,
+          "formato": "indexed2-320x224-v1"
+        },
+        "metricas": {
+          "heap_livre": 179484,
+          "heap_minimo": 155836,
+          "passos": 0,
+          "passos_descartados": 0,
+          "quadros_gerados": 8,
+          "quadros_entregues": 8,
+          "falhas_envio": 0,
+          "fisica": {
+            "amostras": 43587,
+            "media_us": 0.44047537109688667,
+            "max_us": 22
+          },
+          "sensor": {
+            "amostras": 43587,
+            "media_us": 2.58694106040792,
+            "max_us": 43
+          },
+          "desenho": {
+            "amostras": 8,
+            "media_us": 2959.75,
+            "max_us": 2971
+          },
+          "http": {
+            "amostras": 12,
+            "media_us": 18046.666666666668,
+            "max_us": 34241
+          }
+        }
+      }
+    },
+    {
+      "latencia_ms": 18.736534999334253,
+      "status": {
+        "versao": "neo-mova-1",
+        "origem": "ESP32",
+        "boot_id": "88e976014d6ecbdb",
+        "uptime_ms": 44335,
+        "sensor": {
+          "valido": false,
+          "distancia_cm": null,
+          "idade_ms": 58
+        },
+        "jogo": {
+          "fase": "pronto",
+          "pontos": 0,
+          "vidas": 3,
+          "combo": 0
+        },
+        "led": {
+          "modo": "automatico",
+          "ligado": false
+        },
+        "video": {
+          "sequencia": 11,
+          "formato": "indexed2-320x224-v1"
+        },
+        "metricas": {
+          "heap_livre": 179436,
+          "heap_minimo": 154168,
+          "passos": 0,
+          "passos_descartados": 0,
+          "quadros_gerados": 11,
+          "quadros_entregues": 11,
+          "falhas_envio": 0,
+          "fisica": {
+            "amostras": 44076,
+            "media_us": 0.44278065160177876,
+            "max_us": 22
+          },
+          "sensor": {
+            "amostras": 44076,
+            "media_us": 2.5876440693347855,
+            "max_us": 43
+          },
+          "desenho": {
+            "amostras": 11,
+            "media_us": 2959.3636363636365,
+            "max_us": 2971
+          },
+          "http": {
+            "amostras": 16,
+            "media_us": 26447.5,
+            "max_us": 135162
+          }
+        }
+      }
+    },
+    {
+      "latencia_ms": 52.80600799960666,
+      "status": {
+        "versao": "neo-mova-1",
+        "origem": "ESP32",
+        "boot_id": "88e976014d6ecbdb",
+        "uptime_ms": 44883,
+        "sensor": {
+          "valido": false,
+          "distancia_cm": null,
+          "idade_ms": 44
+        },
+        "jogo": {
+          "fase": "pronto",
+          "pontos": 0,
+          "vidas": 3,
+          "combo": 0
+        },
+        "led": {
+          "modo": "automatico",
+          "ligado": false
+        },
+        "video": {
+          "sequencia": 14,
+          "formato": "indexed2-320x224-v1"
+        },
+        "metricas": {
+          "heap_livre": 179464,
+          "heap_minimo": 154168,
+          "passos": 0,
+          "passos_descartados": 0,
+          "quadros_gerados": 14,
+          "quadros_entregues": 14,
+          "falhas_envio": 0,
+          "fisica": {
+            "amostras": 44598,
+            "media_us": 0.44497511099152426,
+            "max_us": 22
+          },
+          "sensor": {
+            "amostras": 44598,
+            "media_us": 2.58787389569039,
+            "max_us": 43
+          },
+          "desenho": {
+            "amostras": 14,
+            "media_us": 2959.6428571428573,
+            "max_us": 2971
+          },
+          "http": {
+            "amostras": 20,
+            "media_us": 28571.25,
+            "max_us": 135162
+          }
+        }
+      }
+    },
+    {
+      "latencia_ms": 28.57303600103478,
+      "status": {
+        "versao": "neo-mova-1",
+        "origem": "ESP32",
+        "boot_id": "88e976014d6ecbdb",
+        "uptime_ms": 45419,
+        "sensor": {
+          "valido": false,
+          "distancia_cm": null,
+          "idade_ms": 14
+        },
+        "jogo": {
+          "fase": "pronto",
+          "pontos": 0,
+          "vidas": 3,
+          "combo": 0
+        },
+        "led": {
+          "modo": "automatico",
+          "ligado": false
+        },
+        "video": {
+          "sequencia": 18,
+          "formato": "indexed2-320x224-v1"
+        },
+        "metricas": {
+          "heap_livre": 177260,
+          "heap_minimo": 154168,
+          "passos": 0,
+          "passos_descartados": 0,
+          "quadros_gerados": 18,
+          "quadros_entregues": 18,
+          "falhas_envio": 0,
+          "fisica": {
+            "amostras": 45102,
+            "media_us": 0.44707551771540066,
+            "max_us": 22
+          },
+          "sensor": {
+            "amostras": 45102,
+            "media_us": 2.58855483127134,
+            "max_us": 43
+          },
+          "desenho": {
+            "amostras": 18,
+            "media_us": 2959.0555555555557,
+            "max_us": 2971
+          },
+          "http": {
+            "amostras": 25,
+            "media_us": 27198.32,
+            "max_us": 135162
+          }
+        }
+      }
+    },
+    {
+      "latencia_ms": 24.622306000310346,
+      "status": {
+        "versao": "neo-mova-1",
+        "origem": "ESP32",
+        "boot_id": "88e976014d6ecbdb",
+        "uptime_ms": 45947,
+        "sensor": {
+          "valido": false,
+          "distancia_cm": null,
+          "idade_ms": 50
+        },
+        "jogo": {
+          "fase": "pronto",
+          "pontos": 0,
+          "vidas": 3,
+          "combo": 0
+        },
+        "led": {
+          "modo": "automatico",
+          "ligado": false
+        },
+        "video": {
+          "sequencia": 22,
+          "formato": "indexed2-320x224-v1"
+        },
+        "metricas": {
+          "heap_livre": 176696,
+          "heap_minimo": 154168,
+          "passos": 0,
+          "passos_descartados": 0,
+          "quadros_gerados": 22,
+          "quadros_entregues": 22,
+          "falhas_envio": 0,
+          "fisica": {
+            "amostras": 45595,
+            "media_us": 0.450224805351464,
+            "max_us": 22
+          },
+          "sensor": {
+            "amostras": 45595,
+            "media_us": 2.589011953065029,
+            "max_us": 43
+          },
+          "desenho": {
+            "amostras": 22,
+            "media_us": 2959.9545454545455,
+            "max_us": 2973
+          },
+          "http": {
+            "amostras": 30,
+            "media_us": 25715.1,
+            "max_us": 135162
+          }
+        }
+      }
+    },
+    {
+      "latencia_ms": 17.005034000248997,
+      "status": {
+        "versao": "neo-mova-1",
+        "origem": "ESP32",
+        "boot_id": "88e976014d6ecbdb",
+        "uptime_ms": 46464,
+        "sensor": {
+          "valido": false,
+          "distancia_cm": null,
+          "idade_ms": 7
+        },
+        "jogo": {
+          "fase": "pronto",
+          "pontos": 0,
+          "vidas": 3,
+          "combo": 0
+        },
+        "led": {
+          "modo": "automatico",
+          "ligado": false
+        },
+        "video": {
+          "sequencia": 26,
+          "formato": "indexed2-320x224-v1"
+        },
+        "metricas": {
+          "heap_livre": 173820,
+          "heap_minimo": 154168,
+          "passos": 0,
+          "passos_descartados": 0,
+          "quadros_gerados": 26,
+          "quadros_entregues": 26,
+          "falhas_envio": 0,
+          "fisica": {
+            "amostras": 46075,
+            "media_us": 0.45321758003255563,
+            "max_us": 22
+          },
+          "sensor": {
+            "amostras": 46075,
+            "media_us": 2.589603906673901,
+            "max_us": 43
+          },
+          "desenho": {
+            "amostras": 26,
+            "media_us": 2959.730769230769,
+            "max_us": 2973
+          },
+          "http": {
+            "amostras": 35,
+            "media_us": 24436.685714285715,
+            "max_us": 135162
+          }
+        }
+      }
+    },
+    {
+      "latencia_ms": 18.227057000331115,
+      "status": {
+        "versao": "neo-mova-1",
+        "origem": "ESP32",
+        "boot_id": "88e976014d6ecbdb",
+        "uptime_ms": 46978,
+        "sensor": {
+          "valido": false,
+          "distancia_cm": null,
+          "idade_ms": 23
+        },
+        "jogo": {
+          "fase": "pronto",
+          "pontos": 0,
+          "vidas": 3,
+          "combo": 0
+        },
+        "led": {
+          "modo": "automatico",
+          "ligado": false
+        },
+        "video": {
+          "sequencia": 29,
+          "formato": "indexed2-320x224-v1"
+        },
+        "metricas": {
+          "heap_livre": 178848,
+          "heap_minimo": 154168,
+          "passos": 0,
+          "passos_descartados": 0,
+          "quadros_gerados": 29,
+          "quadros_entregues": 29,
+          "falhas_envio": 0,
+          "fisica": {
+            "amostras": 46560,
+            "media_us": 0.4557345360824742,
+            "max_us": 22
+          },
+          "sensor": {
+            "amostras": 46560,
+            "media_us": 2.5905283505154637,
+            "max_us": 43
+          },
+          "desenho": {
+            "amostras": 29,
+            "media_us": 2960.48275862069,
+            "max_us": 2973
+          },
+          "http": {
+            "amostras": 39,
+            "media_us": 23606.5641025641,
+            "max_us": 135162
+          }
+        }
+      }
+    },
+    {
+      "latencia_ms": 14.808130999881541,
+      "status": {
+        "versao": "neo-mova-1",
+        "origem": "ESP32",
+        "boot_id": "88e976014d6ecbdb",
+        "uptime_ms": 47498,
+        "sensor": {
+          "valido": false,
+          "distancia_cm": null,
+          "idade_ms": 53
+        },
+        "jogo": {
+          "fase": "pronto",
+          "pontos": 0,
+          "vidas": 3,
+          "combo": 0
+        },
+        "led": {
+          "modo": "automatico",
+          "ligado": false
+        },
+        "video": {
+          "sequencia": 33,
+          "formato": "indexed2-320x224-v1"
+        },
+        "metricas": {
+          "heap_livre": 178816,
+          "heap_minimo": 154168,
+          "passos": 0,
+          "passos_descartados": 0,
+          "quadros_gerados": 33,
+          "quadros_entregues": 33,
+          "falhas_envio": 0,
+          "fisica": {
+            "amostras": 47044,
+            "media_us": 0.458825780120738,
+            "max_us": 22
+          },
+          "sensor": {
+            "amostras": 47044,
+            "media_us": 2.59144630558626,
+            "max_us": 43
+          },
+          "desenho": {
+            "amostras": 33,
+            "media_us": 2960.2727272727275,
+            "max_us": 2973
+          },
+          "http": {
+            "amostras": 44,
+            "media_us": 22782.68181818182,
+            "max_us": 135162
+          }
+        }
+      }
+    },
+    {
+      "latencia_ms": 13.399526000284823,
+      "status": {
+        "versao": "neo-mova-1",
+        "origem": "ESP32",
+        "boot_id": "88e976014d6ecbdb",
+        "uptime_ms": 48011,
+        "sensor": {
+          "valido": false,
+          "distancia_cm": null,
+          "idade_ms": 7
+        },
+        "jogo": {
+          "fase": "pronto",
+          "pontos": 0,
+          "vidas": 3,
+          "combo": 0
+        },
+        "led": {
+          "modo": "automatico",
+          "ligado": false
+        },
+        "video": {
+          "sequencia": 37,
+          "formato": "indexed2-320x224-v1"
+        },
+        "metricas": {
+          "heap_livre": 179480,
+          "heap_minimo": 154168,
+          "passos": 0,
+          "passos_descartados": 0,
+          "quadros_gerados": 37,
+          "quadros_entregues": 37,
+          "falhas_envio": 0,
+          "fisica": {
+            "amostras": 47522,
+            "media_us": 0.4613442195193805,
+            "max_us": 22
+          },
+          "sensor": {
+            "amostras": 47522,
+            "media_us": 2.5918521947729474,
+            "max_us": 43
+          },
+          "desenho": {
+            "amostras": 37,
+            "media_us": 2960.6216216216217,
+            "max_us": 2981
+          },
+          "http": {
+            "amostras": 49,
+            "media_us": 22096.571428571428,
+            "max_us": 135162
+          }
+        }
+      }
+    },
+    {
+      "latencia_ms": 13.074106000203756,
+      "status": {
+        "versao": "neo-mova-1",
+        "origem": "ESP32",
+        "boot_id": "88e976014d6ecbdb",
+        "uptime_ms": 48525,
+        "sensor": {
+          "valido": false,
+          "distancia_cm": null,
+          "idade_ms": 30
+        },
+        "jogo": {
+          "fase": "pronto",
+          "pontos": 0,
+          "vidas": 3,
+          "combo": 0
+        },
+        "led": {
+          "modo": "automatico",
+          "ligado": false
+        },
+        "video": {
+          "sequencia": 41,
+          "formato": "indexed2-320x224-v1"
+        },
+        "metricas": {
+          "heap_livre": 179452,
+          "heap_minimo": 154168,
+          "passos": 0,
+          "passos_descartados": 0,
+          "quadros_gerados": 41,
+          "quadros_entregues": 41,
+          "falhas_envio": 0,
+          "fisica": {
+            "amostras": 47999,
+            "media_us": 0.46413466947228066,
+            "max_us": 22
+          },
+          "sensor": {
+            "amostras": 47999,
+            "media_us": 2.5927206816808686,
+            "max_us": 43
+          },
+          "desenho": {
+            "amostras": 41,
+            "media_us": 2960.4146341463415,
+            "max_us": 2981
+          },
+          "http": {
+            "amostras": 54,
+            "media_us": 21697.277777777777,
+            "max_us": 135162
+          }
+        }
+      }
+    },
+    {
+      "latencia_ms": 40.23848500037275,
+      "status": {
+        "versao": "neo-mova-1",
+        "origem": "ESP32",
+        "boot_id": "88e976014d6ecbdb",
+        "uptime_ms": 49050,
+        "sensor": {
+          "valido": false,
+          "distancia_cm": null,
+          "idade_ms": 59
+        },
+        "jogo": {
+          "fase": "pronto",
+          "pontos": 0,
+          "vidas": 3,
+          "combo": 0
+        },
+        "led": {
+          "modo": "automatico",
+          "ligado": false
+        },
+        "video": {
+          "sequencia": 45,
+          "formato": "indexed2-320x224-v1"
+        },
+        "metricas": {
+          "heap_livre": 179480,
+          "heap_minimo": 154168,
+          "passos": 0,
+          "passos_descartados": 0,
+          "quadros_gerados": 45,
+          "quadros_entregues": 45,
+          "falhas_envio": 0,
+          "fisica": {
+            "amostras": 48487,
+            "media_us": 0.467156144946068,
+            "max_us": 22
+          },
+          "sensor": {
+            "amostras": 48487,
+            "media_us": 2.593210551281787,
+            "max_us": 43
+          },
+          "desenho": {
+            "amostras": 45,
+            "media_us": 2960.2444444444445,
+            "max_us": 2981
+          },
+          "http": {
+            "amostras": 59,
+            "media_us": 21463.4406779661,
+            "max_us": 135162
+          }
+        }
+      }
+    },
+    {
+      "latencia_ms": 14.993196999057545,
+      "status": {
+        "versao": "neo-mova-1",
+        "origem": "ESP32",
+        "boot_id": "88e976014d6ecbdb",
+        "uptime_ms": 49579,
+        "sensor": {
+          "valido": false,
+          "distancia_cm": null,
+          "idade_ms": 27
+        },
+        "jogo": {
+          "fase": "pronto",
+          "pontos": 0,
+          "vidas": 3,
+          "combo": 0
+        },
+        "led": {
+          "modo": "automatico",
+          "ligado": false
+        },
+        "video": {
+          "sequencia": 48,
+          "formato": "indexed2-320x224-v1"
+        },
+        "metricas": {
+          "heap_livre": 179480,
+          "heap_minimo": 154168,
+          "passos": 0,
+          "passos_descartados": 0,
+          "quadros_gerados": 48,
+          "quadros_entregues": 48,
+          "falhas_envio": 0,
+          "fisica": {
+            "amostras": 48988,
+            "media_us": 0.469747693312648,
+            "max_us": 22
+          },
+          "sensor": {
+            "amostras": 48988,
+            "media_us": 2.5935535233118316,
+            "max_us": 43
+          },
+          "desenho": {
+            "amostras": 48,
+            "media_us": 2960.1666666666665,
+            "max_us": 2981
+          },
+          "http": {
+            "amostras": 63,
+            "media_us": 21840.06349206349,
+            "max_us": 135162
+          }
+        }
+      }
+    },
+    {
+      "latencia_ms": 15.340866999395075,
+      "status": {
+        "versao": "neo-mova-1",
+        "origem": "ESP32",
+        "boot_id": "88e976014d6ecbdb",
+        "uptime_ms": 50094,
+        "sensor": {
+          "valido": false,
+          "distancia_cm": null,
+          "idade_ms": 52
+        },
+        "jogo": {
+          "fase": "pronto",
+          "pontos": 0,
+          "vidas": 3,
+          "combo": 0
+        },
+        "led": {
+          "modo": "automatico",
+          "ligado": false
+        },
+        "video": {
+          "sequencia": 52,
+          "formato": "indexed2-320x224-v1"
+        },
+        "metricas": {
+          "heap_livre": 179468,
+          "heap_minimo": 154168,
+          "passos": 0,
+          "passos_descartados": 0,
+          "quadros_gerados": 52,
+          "quadros_entregues": 52,
+          "falhas_envio": 0,
+          "fisica": {
+            "amostras": 49467,
+            "media_us": 0.4719509976347868,
+            "max_us": 22
+          },
+          "sensor": {
+            "amostras": 49467,
+            "media_us": 2.593951523237714,
+            "max_us": 43
+          },
+          "desenho": {
+            "amostras": 52,
+            "media_us": 2960.1346153846152,
+            "max_us": 2981
+          },
+          "http": {
+            "amostras": 68,
+            "media_us": 21575.75,
+            "max_us": 135162
+          }
+        }
+      }
+    },
+    {
+      "latencia_ms": 15.019651000329759,
+      "status": {
+        "versao": "neo-mova-1",
+        "origem": "ESP32",
+        "boot_id": "88e976014d6ecbdb",
+        "uptime_ms": 50609,
+        "sensor": {
+          "valido": false,
+          "distancia_cm": null,
+          "idade_ms": 7
+        },
+        "jogo": {
+          "fase": "pronto",
+          "pontos": 0,
+          "vidas": 3,
+          "combo": 0
+        },
+        "led": {
+          "modo": "automatico",
+          "ligado": false
+        },
+        "video": {
+          "sequencia": 56,
+          "formato": "indexed2-320x224-v1"
+        },
+        "metricas": {
+          "heap_livre": 179480,
+          "heap_minimo": 154168,
+          "passos": 0,
+          "passos_descartados": 0,
+          "quadros_gerados": 56,
+          "quadros_entregues": 56,
+          "falhas_envio": 0,
+          "fisica": {
+            "amostras": 49948,
+            "media_us": 0.47451349403379517,
+            "max_us": 22
+          },
+          "sensor": {
+            "amostras": 49948,
+            "media_us": 2.59463842396092,
+            "max_us": 43
+          },
+          "desenho": {
+            "amostras": 56,
+            "media_us": 2960.0178571428573,
+            "max_us": 2981
+          },
+          "http": {
+            "amostras": 73,
+            "media_us": 21451.13698630137,
+            "max_us": 135162
+          }
+        }
+      }
+    },
+    {
+      "latencia_ms": 13.418258000456262,
+      "status": {
+        "versao": "neo-mova-1",
+        "origem": "ESP32",
+        "boot_id": "88e976014d6ecbdb",
+        "uptime_ms": 51125,
+        "sensor": {
+          "valido": false,
+          "distancia_cm": null,
+          "idade_ms": 32
+        },
+        "jogo": {
+          "fase": "pronto",
+          "pontos": 0,
+          "vidas": 3,
+          "combo": 0
+        },
+        "led": {
+          "modo": "automatico",
+          "ligado": false
+        },
+        "video": {
+          "sequencia": 60,
+          "formato": "indexed2-320x224-v1"
+        },
+        "metricas": {
+          "heap_livre": 179456,
+          "heap_minimo": 154168,
+          "passos": 0,
+          "passos_descartados": 0,
+          "quadros_gerados": 60,
+          "quadros_entregues": 60,
+          "falhas_envio": 0,
+          "fisica": {
+            "amostras": 50430,
+            "media_us": 0.4769978187586754,
+            "max_us": 22
+          },
+          "sensor": {
+            "amostras": 50430,
+            "media_us": 2.5954788816180843,
+            "max_us": 43
+          },
+          "desenho": {
+            "amostras": 60,
+            "media_us": 2960.2,
+            "max_us": 2981
+          },
+          "http": {
+            "amostras": 78,
+            "media_us": 21119.79487179487,
+            "max_us": 135162
+          }
+        }
+      }
+    },
+    {
+      "latencia_ms": 19.073933999607107,
+      "status": {
+        "versao": "neo-mova-1",
+        "origem": "ESP32",
+        "boot_id": "88e976014d6ecbdb",
+        "uptime_ms": 51642,
+        "sensor": {
+          "valido": false,
+          "distancia_cm": null,
+          "idade_ms": 58
+        },
+        "jogo": {
+          "fase": "pronto",
+          "pontos": 0,
+          "vidas": 3,
+          "combo": 0
+        },
+        "led": {
+          "modo": "automatico",
+          "ligado": false
+        },
+        "video": {
+          "sequencia": 64,
+          "formato": "indexed2-320x224-v1"
+        },
+        "metricas": {
+          "heap_livre": 179468,
+          "heap_minimo": 154168,
+          "passos": 0,
+          "passos_descartados": 0,
+          "quadros_gerados": 64,
+          "quadros_entregues": 64,
+          "falhas_envio": 0,
+          "fisica": {
+            "amostras": 50911,
+            "media_us": 0.4794248787099055,
+            "max_us": 22
+          },
+          "sensor": {
+            "amostras": 50911,
+            "media_us": 2.5960990748561215,
+            "max_us": 43
+          },
+          "desenho": {
+            "amostras": 64,
+            "media_us": 2960.109375,
+            "max_us": 2981
+          },
+          "http": {
+            "amostras": 83,
+            "media_us": 20822.77108433735,
+            "max_us": 135162
+          }
+        }
+      }
+    },
+    {
+      "latencia_ms": 12.69832999969367,
+      "status": {
+        "versao": "neo-mova-1",
+        "origem": "ESP32",
+        "boot_id": "88e976014d6ecbdb",
+        "uptime_ms": 52158,
+        "sensor": {
+          "valido": false,
+          "distancia_cm": null,
+          "idade_ms": 14
+        },
+        "jogo": {
+          "fase": "pronto",
+          "pontos": 0,
+          "vidas": 3,
+          "combo": 0
+        },
+        "led": {
+          "modo": "automatico",
+          "ligado": false
+        },
+        "video": {
+          "sequencia": 68,
+          "formato": "indexed2-320x224-v1"
+        },
+        "metricas": {
+          "heap_livre": 179464,
+          "heap_minimo": 154168,
+          "passos": 0,
+          "passos_descartados": 0,
+          "quadros_gerados": 68,
+          "quadros_entregues": 68,
+          "falhas_envio": 0,
+          "fisica": {
+            "amostras": 51391,
+            "media_us": 0.48169913019789456,
+            "max_us": 22
+          },
+          "sensor": {
+            "amostras": 51391,
+            "media_us": 2.596699811250997,
+            "max_us": 43
+          },
+          "desenho": {
+            "amostras": 68,
+            "media_us": 2960.220588235294,
+            "max_us": 2981
+          },
+          "http": {
+            "amostras": 88,
+            "media_us": 20561.159090909092,
+            "max_us": 135162
+          }
+        }
+      }
+    },
+    {
+      "latencia_ms": 16.166348999831825,
+      "status": {
+        "versao": "neo-mova-1",
+        "origem": "ESP32",
+        "boot_id": "88e976014d6ecbdb",
+        "uptime_ms": 52671,
+        "sensor": {
+          "valido": false,
+          "distancia_cm": null,
+          "idade_ms": 37
+        },
+        "jogo": {
+          "fase": "pronto",
+          "pontos": 0,
+          "vidas": 3,
+          "combo": 0
+        },
+        "led": {
+          "modo": "automatico",
+          "ligado": false
+        },
+        "video": {
+          "sequencia": 72,
+          "formato": "indexed2-320x224-v1"
+        },
+        "metricas": {
+          "heap_livre": 179472,
+          "heap_minimo": 154168,
+          "passos": 0,
+          "passos_descartados": 0,
+          "quadros_gerados": 72,
+          "quadros_entregues": 72,
+          "falhas_envio": 0,
+          "fisica": {
+            "amostras": 51869,
+            "media_us": 0.48414274422101833,
+            "max_us": 22
+          },
+          "sensor": {
+            "amostras": 51869,
+            "media_us": 2.5971582255297,
+            "max_us": 43
+          },
+          "desenho": {
+            "amostras": 72,
+            "media_us": 2960.1111111111113,
+            "max_us": 2981
+          },
+          "http": {
+            "amostras": 93,
+            "media_us": 20379.494623655915,
+            "max_us": 135162
+          }
+        }
+      }
+    },
+    {
+      "latencia_ms": 29.786713999783387,
+      "status": {
+        "versao": "neo-mova-1",
+        "origem": "ESP32",
+        "boot_id": "88e976014d6ecbdb",
+        "uptime_ms": 53202,
+        "sensor": {
+          "valido": false,
+          "distancia_cm": null,
+          "idade_ms": 6
+        },
+        "jogo": {
+          "fase": "pronto",
+          "pontos": 0,
+          "vidas": 3,
+          "combo": 0
+        },
+        "led": {
+          "modo": "automatico",
+          "ligado": false
+        },
+        "video": {
+          "sequencia": 75,
+          "formato": "indexed2-320x224-v1"
+        },
+        "metricas": {
+          "heap_livre": 176876,
+          "heap_minimo": 154168,
+          "passos": 0,
+          "passos_descartados": 0,
+          "quadros_gerados": 75,
+          "quadros_entregues": 75,
+          "falhas_envio": 0,
+          "fisica": {
+            "amostras": 52372,
+            "media_us": 0.4861185366226228,
+            "max_us": 22
+          },
+          "sensor": {
+            "amostras": 52372,
+            "media_us": 2.5980103872298175,
+            "max_us": 43
+          },
+          "desenho": {
+            "amostras": 75,
+            "media_us": 2960.0933333333332,
+            "max_us": 2981
+          },
+          "http": {
+            "amostras": 97,
+            "media_us": 21594.494845360823,
+            "max_us": 136194
+          }
+        }
+      }
+    },
+    {
+      "latencia_ms": 17.268886000238126,
+      "status": {
+        "versao": "neo-mova-1",
+        "origem": "ESP32",
+        "boot_id": "88e976014d6ecbdb",
+        "uptime_ms": 53719,
+        "sensor": {
+          "valido": false,
+          "distancia_cm": null,
+          "idade_ms": 24
+        },
+        "jogo": {
+          "fase": "pronto",
+          "pontos": 0,
+          "vidas": 3,
+          "combo": 0
+        },
+        "led": {
+          "modo": "automatico",
+          "ligado": false
+        },
+        "video": {
+          "sequencia": 78,
+          "formato": "indexed2-320x224-v1"
+        },
+        "metricas": {
+          "heap_livre": 175620,
+          "heap_minimo": 154168,
+          "passos": 0,
+          "passos_descartados": 0,
+          "quadros_gerados": 78,
+          "quadros_entregues": 78,
+          "falhas_envio": 0,
+          "fisica": {
+            "amostras": 52860,
+            "media_us": 0.48726825576995836,
+            "max_us": 22
+          },
+          "sensor": {
+            "amostras": 52860,
+            "media_us": 2.5987135830495647,
+            "max_us": 43
+          },
+          "desenho": {
+            "amostras": 78,
+            "media_us": 2960.1923076923076,
+            "max_us": 2981
+          },
+          "http": {
+            "amostras": 101,
+            "media_us": 21682.148514851484,
+            "max_us": 136194
+          }
+        }
+      }
+    },
+    {
+      "latencia_ms": 22.547216000020853,
+      "status": {
+        "versao": "neo-mova-1",
+        "origem": "ESP32",
+        "boot_id": "88e976014d6ecbdb",
+        "uptime_ms": 54244,
+        "sensor": {
+          "valido": false,
+          "distancia_cm": null,
+          "idade_ms": 59
+        },
+        "jogo": {
+          "fase": "pronto",
+          "pontos": 0,
+          "vidas": 3,
+          "combo": 0
+        },
+        "led": {
+          "modo": "automatico",
+          "ligado": false
+        },
+        "video": {
+          "sequencia": 82,
+          "formato": "indexed2-320x224-v1"
+        },
+        "metricas": {
+          "heap_livre": 179480,
+          "heap_minimo": 154168,
+          "passos": 0,
+          "passos_descartados": 0,
+          "quadros_gerados": 82,
+          "quadros_entregues": 82,
+          "falhas_envio": 0,
+          "fisica": {
+            "amostras": 53349,
+            "media_us": 0.48915631033383944,
+            "max_us": 22
+          },
+          "sensor": {
+            "amostras": 53349,
+            "media_us": 2.59939267840072,
+            "max_us": 43
+          },
+          "desenho": {
+            "amostras": 82,
+            "media_us": 2960.3414634146343,
+            "max_us": 2981
+          },
+          "http": {
+            "amostras": 106,
+            "media_us": 21670.72641509434,
+            "max_us": 136194
+          }
+        }
+      }
+    },
+    {
+      "latencia_ms": 125.2488540012564,
+      "status": {
+        "versao": "neo-mova-1",
+        "origem": "ESP32",
+        "boot_id": "88e976014d6ecbdb",
+        "uptime_ms": 54864,
+        "sensor": {
+          "valido": false,
+          "distancia_cm": null,
+          "idade_ms": 49
+        },
+        "jogo": {
+          "fase": "pronto",
+          "pontos": 0,
+          "vidas": 3,
+          "combo": 0
+        },
+        "led": {
+          "modo": "automatico",
+          "ligado": false
+        },
+        "video": {
+          "sequencia": 85,
+          "formato": "indexed2-320x224-v1"
+        },
+        "metricas": {
+          "heap_livre": 170616,
+          "heap_minimo": 154168,
+          "passos": 0,
+          "passos_descartados": 0,
+          "quadros_gerados": 85,
+          "quadros_entregues": 85,
+          "falhas_envio": 0,
+          "fisica": {
+            "amostras": 53942,
+            "media_us": 0.4895072485261948,
+            "max_us": 22
+          },
+          "sensor": {
+            "amostras": 53942,
+            "media_us": 2.5996626005709835,
+            "max_us": 43
+          },
+          "desenho": {
+            "amostras": 85,
+            "media_us": 2960.3176470588237,
+            "max_us": 2981
+          },
+          "http": {
+            "amostras": 110,
+            "media_us": 23603.6,
+            "max_us": 194154
+          }
+        }
+      }
+    },
+    {
+      "latencia_ms": 31.25161699972523,
+      "status": {
+        "versao": "neo-mova-1",
+        "origem": "ESP32",
+        "boot_id": "88e976014d6ecbdb",
+        "uptime_ms": 55401,
+        "sensor": {
+          "valido": false,
+          "distancia_cm": null,
+          "idade_ms": 26
+        },
+        "jogo": {
+          "fase": "pronto",
+          "pontos": 0,
+          "vidas": 3,
+          "combo": 0
+        },
+        "led": {
+          "modo": "automatico",
+          "ligado": false
+        },
+        "video": {
+          "sequencia": 89,
+          "formato": "indexed2-320x224-v1"
+        },
+        "metricas": {
+          "heap_livre": 178728,
+          "heap_minimo": 154168,
+          "passos": 0,
+          "passos_descartados": 0,
+          "quadros_gerados": 89,
+          "quadros_entregues": 89,
+          "falhas_envio": 0,
+          "fisica": {
+            "amostras": 54443,
+            "media_us": 0.491449773157247,
+            "max_us": 22
+          },
+          "sensor": {
+            "amostras": 54443,
+            "media_us": 2.6000220414010986,
+            "max_us": 43
+          },
+          "desenho": {
+            "amostras": 89,
+            "media_us": 2960.325842696629,
+            "max_us": 2981
+          },
+          "http": {
+            "amostras": 115,
+            "media_us": 23437.391304347828,
+            "max_us": 194154
+          }
+        }
+      }
+    },
+    {
+      "latencia_ms": 31.28362300049048,
+      "status": {
+        "versao": "neo-mova-1",
+        "origem": "ESP32",
+        "boot_id": "88e976014d6ecbdb",
+        "uptime_ms": 55928,
+        "sensor": {
+          "valido": false,
+          "distancia_cm": null,
+          "idade_ms": 62
+        },
+        "jogo": {
+          "fase": "pronto",
+          "pontos": 0,
+          "vidas": 3,
+          "combo": 0
+        },
+        "led": {
+          "modo": "automatico",
+          "ligado": false
+        },
+        "video": {
+          "sequencia": 93,
+          "formato": "indexed2-320x224-v1"
+        },
+        "metricas": {
+          "heap_livre": 176304,
+          "heap_minimo": 154168,
+          "passos": 0,
+          "passos_descartados": 0,
+          "quadros_gerados": 93,
+          "quadros_entregues": 93,
+          "falhas_envio": 0,
+          "fisica": {
+            "amostras": 54934,
+            "media_us": 0.4929187752575818,
+            "max_us": 22
+          },
+          "sensor": {
+            "amostras": 54934,
+            "media_us": 2.601103141952161,
+            "max_us": 43
+          },
+          "desenho": {
+            "amostras": 93,
+            "media_us": 2960.2365591397847,
+            "max_us": 2981
+          },
+          "http": {
+            "amostras": 120,
+            "media_us": 23174.625,
+            "max_us": 194154
+          }
+        }
+      }
+    },
+    {
+      "latencia_ms": 41.61266600021918,
+      "status": {
+        "versao": "neo-mova-1",
+        "origem": "ESP32",
+        "boot_id": "88e976014d6ecbdb",
+        "uptime_ms": 56472,
+        "sensor": {
+          "valido": false,
+          "distancia_cm": null,
+          "idade_ms": 43
+        },
+        "jogo": {
+          "fase": "pronto",
+          "pontos": 0,
+          "vidas": 3,
+          "combo": 0
+        },
+        "led": {
+          "modo": "automatico",
+          "ligado": false
+        },
+        "video": {
+          "sequencia": 97,
+          "formato": "indexed2-320x224-v1"
+        },
+        "metricas": {
+          "heap_livre": 178976,
+          "heap_minimo": 154168,
+          "passos": 0,
+          "passos_descartados": 0,
+          "quadros_gerados": 97,
+          "quadros_entregues": 97,
+          "falhas_envio": 0,
+          "fisica": {
+            "amostras": 55444,
+            "media_us": 0.4944628814659837,
+            "max_us": 22
+          },
+          "sensor": {
+            "amostras": 55444,
+            "media_us": 2.6013274655508263,
+            "max_us": 43
+          },
+          "desenho": {
+            "amostras": 97,
+            "media_us": 2960.1649484536083,
+            "max_us": 2981
+          },
+          "http": {
+            "amostras": 125,
+            "media_us": 23013.944,
+            "max_us": 194154
+          }
+        }
+      }
+    }
+  ],
+  "conexao": {
+    "code": 0,
+    "saida": "\u001b[2K\nDevice 'wlp1s0' successfully activated with '25bb8b03-2b8f-440a-b146-7abd1cfae001'.\n",
+    "erro": ""
+  },
+  "inicial": {
+    "versao": "neo-mova-1",
+    "origem": "ESP32",
+    "boot_id": "88e976014d6ecbdb",
+    "uptime_ms": 42670,
+    "sensor": {
+      "valido": false,
+      "distancia_cm": null,
+      "idade_ms": 3
+    },
+    "jogo": {
+      "fase": "pronto",
+      "pontos": 0,
+      "vidas": 3,
+      "combo": 0
+    },
+    "led": {
+      "modo": "automatico",
+      "ligado": false
+    },
+    "video": {
+      "sequencia": 0,
+      "formato": "indexed2-320x224-v1"
+    },
+    "metricas": {
+      "heap_livre": 179996,
+      "heap_minimo": 157468,
+      "passos": 0,
+      "passos_descartados": 0,
+      "quadros_gerados": 0,
+      "quadros_entregues": 0,
+      "falhas_envio": 0,
+      "fisica": {
+        "amostras": 42516,
+        "media_us": 0.43197854925204626,
+        "max_us": 18
+      },
+      "sensor": {
+        "amostras": 42516,
+        "media_us": 2.585802991814846,
+        "max_us": 43
+      },
+      "desenho": {
+        "amostras": 0,
+        "media_us": 0,
+        "max_us": 0
+      },
+      "http": {
+        "amostras": 1,
+        "media_us": 14948,
+        "max_us": 14948
+      }
+    }
+  },
+  "quadros_ms": [
+    45.571647000542725,
+    29.207049001342966,
+    32.284991999404156,
+    34.31080100017425,
+    43.876243000340764,
+    38.46270400026697,
+    35.509858000295935,
+    30.359657999724732,
+    43.46801700012293,
+    149.88319099938963,
+    64.26094100061164,
+    133.66524100092647,
+    46.652340000946424,
+    57.4587809987861,
+    45.77048400096828,
+    48.8799620015925,
+    39.940873999512405,
+    35.39391399863234,
+    26.82031500080484,
+    38.943196001127944,
+    34.98203200069838,
+    25.57775000059337,
+    27.473203001136426,
+    29.16050699968764,
+    29.36987599969143,
+    29.69472499898984,
+    35.89843999907316,
+    44.361302998368046,
+    33.00790199864423,
+    33.491848000267055,
+    30.676583000968094,
+    28.67811500073003,
+    26.67843599920161,
+    37.3013179996633,
+    25.556688000506256,
+    31.78579199993692,
+    25.55662699887762,
+    36.557511000864906,
+    27.004075000149896,
+    27.412989000367816,
+    28.153578999990714,
+    31.39565300079994,
+    36.94630300014978,
+    25.643663000664674,
+    41.57415400004538,
+    114.0527329989709,
+    78.03018099912151,
+    43.17231200002425,
+    30.20682799979113,
+    33.24295099992014,
+    39.824687999498565,
+    30.471242000203347,
+    26.87706500000786,
+    36.80193499894813,
+    32.95859999889217,
+    34.555027001260896,
+    39.71112499857554,
+    30.16651600046316,
+    31.43158100101573,
+    30.082675000812742,
+    24.974466001367546,
+    29.415135000817827,
+    35.029818000111845,
+    31.191553000098793,
+    35.12007399876893,
+    30.526699001711677,
+    27.016464999178424,
+    24.4851089992153,
+    28.155416999652516,
+    27.534279000974493,
+    30.82384200024535,
+    29.493715999706183,
+    58.855323999523534,
+    37.034330998722,
+    145.7105749996117,
+    32.613604998914525,
+    52.93326999890269,
+    29.59748499961279,
+    39.671444001214695,
+    30.438838999543805,
+    51.33245400065789,
+    44.72208799961663,
+    37.757739000880974,
+    139.52136999978393,
+    208.8722599983157,
+    40.75388100136479,
+    30.465457999525825,
+    30.163466999511,
+    26.838347001103102,
+    31.505249000474578,
+    28.460336001444375,
+    26.238432999889483,
+    50.2809649988194,
+    35.29981800056703,
+    33.962998999413685,
+    33.246026001506834,
+    31.269463999706204,
+    26.19635399969411,
+    31.824405001316336,
+    27.622588000667747
+  ],
+  "final": {
+    "versao": "neo-mova-1",
+    "origem": "ESP32",
+    "boot_id": "88e976014d6ecbdb",
+    "uptime_ms": 56998,
+    "sensor": {
+      "valido": false,
+      "distancia_cm": null,
+      "idade_ms": 3
+    },
+    "jogo": {
+      "fase": "pronto",
+      "pontos": 0,
+      "vidas": 3,
+      "combo": 0
+    },
+    "led": {
+      "modo": "automatico",
+      "ligado": false
+    },
+    "video": {
+      "sequencia": 100,
+      "formato": "indexed2-320x224-v1"
+    },
+    "metricas": {
+      "heap_livre": 179444,
+      "heap_minimo": 154168,
+      "passos": 0,
+      "passos_descartados": 0,
+      "quadros_gerados": 100,
+      "quadros_entregues": 100,
+      "falhas_envio": 0,
+      "fisica": {
+        "amostras": 55939,
+        "media_us": 0.4964157385723735,
+        "max_us": 22
+      },
+      "sensor": {
+        "amostras": 55939,
+        "media_us": 2.602584958615635,
+        "max_us": 56
+      },
+      "desenho": {
+        "amostras": 100,
+        "media_us": 2960.28,
+        "max_us": 2981
+      },
+      "http": {
+        "amostras": 130,
+        "media_us": 22647.515384615384,
+        "max_us": 194154
+      }
+    }
+  }
+}

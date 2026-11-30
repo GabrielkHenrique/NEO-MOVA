@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#111816">
+<title>NEO MOVA — Quebra-blocos</title>
+<link rel="stylesheet" href="estilo.css"><script defer src="simulador.js"></script><script defer src="cenario.js"></script><script defer src="pagina.js"></script>
+</head>
+<body>
+<a class="pular" href="#cenario">Pular para o jogo</a>
+<header><a class="marca" href="#jogo"><span class="logo">▟</span> NEO MOVA<span class="edicao">ARCADE / 01</span></a><span class="selo">● SIMULAÇÃO LOCAL</span></header>
+<main>
+<section class="intro"><div><p class="micro">UM SENSOR. UMA RAQUETE. MAIS UMA PARTIDA.</p><h1>MENOS POLÍGONOS.<br><span>MAIS UMA PARTIDA.</span></h1></div><p>O espírito do Pong.<br>A vontade de quebrar tudo.<br><span>Agora, com o seu movimento.</span></p></section>
+<div class="layout" id="jogo">
+<section class="maquina" aria-label="Jogo quebra-blocos">
+<div class="faixa"><span>NEO MOVA<span class="submarca"> / QUEBRA-BLOCOS</span></span><span class="estrela">✳</span><span>1 PLAYER</span></div>
+<div class="placar"><div>PONTOS<strong id="pontos">0000</strong></div><div>BLOCOS<strong id="blocos">00 / 24</strong></div><div>VIDAS<strong id="vidas">◆ ◆ ◆</strong></div></div>
+<div class="tela"><canvas id="cenario" width="320" height="224" tabindex="0" aria-label="Quebra-blocos simulado" aria-describedby="ajuda-jogo">Seu navegador precisa oferecer Canvas para exibir o jogo. Os controles e estados estão descritos nesta página.</canvas><div class="sobreposicao" id="convite"><span class="micro">CARTUCHO 001</span><h2>QUEBRA<br><span>BLOCOS</span></h2><p id="texto-convite">24 blocos. 3 vidas. Só mais uma.</p><button id="iniciar" class="principal">▶ INICIAR PARTIDA</button></div><div class="alerta" id="alerta" aria-hidden="true" hidden></div></div>
+<div class="barra-jogo"><span id="status" role="status">AGUARDANDO JOGADOR</span><button id="pausar" disabled>Ⅱ PAUSAR</button></div>
+<div class="instrucoes" id="ajuda-jogo"><span><kbd>←</kbd> <kbd>→</kbd> MOVER</span><span><kbd>ESPAÇO</kbd> INICIAR / PAUSAR</span><span>MOUSE / TOQUE NA TELA</span></div>
+</section>
+<aside class="painel"><p class="micro">ENTRADA / 01</p><h2>SEU MOVIMENTO<br> VIRA CONTROLE.</h2><p class="explicacao">A distância move a raquete. Nesta prévia, simule com o controle abaixo, as setas ou o ponteiro na tela.</p>
+<p id="sensor-status" class="sensor-status" role="status">SENSOR SIMULADO · LEITURA VÁLIDA</p>
+<div class="medida"><strong id="distancia-valor">35.0</strong><span>CM<br><small>SIMULADOS</small></span></div>
+<label for="distancia" class="micro">DISTÂNCIA DO ALVO</label><input id="distancia" type="range" min="10" max="60" step="0.1" value="35"><div class="extremos"><span>10 CM ← ESQUERDA</span><span>DIREITA → 60 CM</span></div>
+<div class="mapa"><span id="marcador"></span></div><p class="dica">A borda da raquete muda o ângulo da bola.<br>Quebre blocos em sequência para fazer combo.</p>
+<label class="falha"><input id="falha" type="checkbox" aria-describedby="ajuda-falha"> SIMULAR FALHA DO SENSOR</label><p class="nota" id="ajuda-falha">Sem leitura válida, o jogo congela. Nenhuma vida é perdida pela falha.</p>
+<div class="linha"></div><p class="micro">SAÍDA / 02</p><div class="led-titulo"><h3>LED DE IMPACTO</h3><span id="led" class="led" aria-hidden="true"></span></div><p id="led-status">AUTOMÁTICO · PULSA NAS COLISÕES</p><div class="botoes-led"><button data-led="ligar">LIGAR</button><button data-led="desligar">DESLIGAR</button><button data-led="automatico" aria-pressed="true">AUTO</button></div><p class="nota">LED simulado. Comando manual pausa a partida.</p>
+</aside>
+</div>
+<section class="bancada"><div class="titulo-secao"><h2>O QUE ACONTECE POR DENTRO.</h2><span>SEM ESP32 CONECTADO</span></div><div class="dados"><div><span>MOTOR DA PRÉVIA</span><strong>FÍSICA A PASSO FIXO</strong><p>100 passos por segundo de tempo simulado</p></div><div><span>TRABALHO DO FUTURO ESP32</span><strong>LER → CALCULAR → DESENHAR</strong><p>Sensor, física, pixels, LED, logs e servidor</p></div><div><span>ORIGEM DOS DADOS</span><strong>SIMULADOR JAVASCRIPT</strong><p>Sem HTTP, GPIO ou medição de CPU da placa</p></div></div><div class="console"><div class="console-topo"><span>EVENTOS / SIMULADOR</span><button id="baixar">↓ BAIXAR LOG</button></div><pre id="logs" tabindex="0" aria-label="Eventos simulados mais recentes primeiro"></pre><div class="console-fim"><span>BUFFER: 100 EVENTOS · VOLÁTIL</span><span id="contador-log"></span></div></div></section>
+<section class="conceito"><p class="micro">GRÁFICO PEQUENO. LÓGICA DE VERDADE.</p><h2>ATÉ OS PIXELS<br>VÃO SAIR DA PLACA.</h2><p>Esta versão roda inteiramente no computador. Na etapa embarcada, o ESP32 vai decidir cada colisão, ponto e vida — e desenhar cada quadro em quatro cores. O navegador só vai exibir os pixels recebidos. O plano inclui medir tempo de processamento, memória livre e resposta da rede.</p><a href="docs/GUIA-REQUISITOS.md">GUIA DOS REQUISITOS ↗</a><a href="PLANO.md">LER PLANO TÉCNICO ↗</a><a href="arquivo/correio-das-aguas/index.html">VER A PRÉVIA ANTERIOR ↗</a></section>
+</main><footer><span>NEO MOVA © 2026 / PROTÓTIPO ACADÊMICO</span><span>320 × 224 PIXELS. 4 CORES. SEM ENGINE.</span></footer>
+</body></html>

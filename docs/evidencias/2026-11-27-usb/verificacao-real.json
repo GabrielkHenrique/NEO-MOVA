@@ -1,0 +1,111 @@
+{
+  "tipo": "PLACA REAL VIA USB",
+  "inicial": {
+    "versao": "neo-mova-web-1",
+    "origem": "ESP32",
+    "boot_id": "a4df2e4bf577eee6",
+    "uptime_ms": 11552,
+    "sensor": {
+      "valido": false,
+      "perna_levantada": false,
+      "distancia_cm": null,
+      "idade_ms": 6
+    },
+    "led": {
+      "modo": "automatico",
+      "ligado": false
+    },
+    "jogo": {
+      "execucao": "cliente_web"
+    },
+    "metricas": {
+      "heap_livre": 208412,
+      "heap_minimo": 206812,
+      "maior_bloco_livre": 110580,
+      "amostras_sensor": 163,
+      "amostras_validas": 0,
+      "amostras_invalidas": 163,
+      "transicoes_perna": 0,
+      "latencia_transicao_ms": 0,
+      "latencia_transicao_max_ms": 0
+    },
+    "usb_id": 2,
+    "transporte": "USB"
+  },
+  "leituras": [
+    {
+      "valido": false,
+      "perna_levantada": false,
+      "distancia_cm": null,
+      "idade_ms": 56
+    },
+    {
+      "valido": false,
+      "perna_levantada": false,
+      "distancia_cm": null,
+      "idade_ms": 16
+    },
+    {
+      "valido": false,
+      "perna_levantada": false,
+      "distancia_cm": null,
+      "idade_ms": 8
+    },
+    {
+      "valido": false,
+      "perna_levantada": false,
+      "distancia_cm": null,
+      "idade_ms": 70
+    },
+    {
+      "valido": false,
+      "perna_levantada": false,
+      "distancia_cm": null,
+      "idade_ms": 62
+    },
+    {
+      "valido": false,
+      "perna_levantada": false,
+      "distancia_cm": null,
+      "idade_ms": 54
+    },
+    {
+      "valido": false,
+      "perna_levantada": false,
+      "distancia_cm": null,
+      "idade_ms": 16
+    },
+    {
+      "valido": false,
+      "perna_levantada": false,
+      "distancia_cm": null,
+      "idade_ms": 9
+    },
+    {
+      "valido": false,
+      "perna_levantada": false,
+      "distancia_cm": null,
+      "idade_ms": 71
+    },
+    {
+      "valido": false,
+      "perna_levantada": false,
+      "distancia_cm": null,
+      "idade_ms": 63
+    }
+  ],
+  "comandos": [
+    {
+      "modo": "ligar",
+      "ligado": true
+    },
+    {
+      "modo": "desligar",
+      "ligado": false
+    }
+  ],
+  "restaurado": {
+    "modo": "automatico",
+    "ligado": false
+  }
+}

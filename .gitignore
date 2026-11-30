@@ -1,0 +1,17 @@
+# Saídas locais e cópias de firmware da bancada
+__pycache__/
+*.pyc
+node_modules/
+**/build/
+*.bin
+*.elf
+*.map
+.DS_Store
+# Capturas de vídeo sem procedência documentada
+videoplayback
+# Cópias de flash, saídas de compilação e metadados de outro repositório
+docs/evidencias/**/build/
+docs/evidencias/**/*.bin
+firmware/neo_mova/build/
+site-pipo-mobile/.git/
+site-pipo-mobile/

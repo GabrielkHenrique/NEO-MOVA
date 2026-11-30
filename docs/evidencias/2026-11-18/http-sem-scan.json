@@ -1,0 +1,10 @@
+{
+  "restauracao": true,
+  "amostras": [],
+  "conexao": {
+    "code": 10,
+    "saida": "",
+    "erro": "Error: No network with SSID 'NEO-MOVA' found.\n"
+  },
+  "erro": "Falha ao conectar AP"
+}

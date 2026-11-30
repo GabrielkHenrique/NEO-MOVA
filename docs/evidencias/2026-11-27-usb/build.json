@@ -1,0 +1,8 @@
+{
+  "sha256": "9ebe1c94f52a7f564fd3ae4f10316abb7d0e9c32b7a077b3d1a4ce7618259f24",
+  "bytes": 1088592,
+  "offset": "0x10000",
+  "flash_reportada": 1088448,
+  "ram_estatica": 46424,
+  "backup_aplicacao": "/home/gabrielhenri/Documents/NEO-MOVA-backups/app-antes-usb-2026-11-27.bin"
+}

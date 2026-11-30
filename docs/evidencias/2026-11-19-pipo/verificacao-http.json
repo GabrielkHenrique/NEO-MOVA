@@ -1,0 +1,145 @@
+{
+  "url": "http://192.168.4.1/",
+  "restauracao_wifi": true,
+  "pagina": {
+    "status": 200,
+    "bytes": 10679,
+    "pipo": false,
+    "painel_bancada": false,
+    "latencia_ms": 63.05
+  },
+  "audio": {
+    "status": 200,
+    "bytes": 1022632,
+    "ogg": true,
+    "content_type": "audio/ogg",
+    "latencia_ms": 1833.38
+  },
+  "sensor": {
+    "status": 200,
+    "resposta": {
+      "valido": false,
+      "distancia_cm": null,
+      "idade_ms": 28
+    },
+    "latencia_ms": 13.01
+  },
+  "status": {
+    "status": 200,
+    "resposta": {
+      "versao": "pipo-esp32-1",
+      "origem": "ESP32",
+      "boot_id": "d19ba72fb882d31a",
+      "uptime_ms": 39856,
+      "sensor": {
+        "valido": false,
+        "distancia_cm": null,
+        "idade_ms": 42
+      },
+      "jogo": {
+        "fase": "menu",
+        "modo": "calmo",
+        "pontos": 0,
+        "peixes": 0,
+        "combo": 0,
+        "bioma": 1,
+        "estrelas": 0,
+        "recorde": 0,
+        "melhor_estrelas": 0,
+        "chapeu": 0,
+        "chapeus_liberados": 1,
+        "progresso": 0,
+        "desafio_s": 0,
+        "desafio_meta_s": 0
+      },
+      "led": {
+        "modo": "automatico",
+        "ligado": false
+      },
+      "video": {
+        "sequencia": 0,
+        "formato": "indexed4-320x224-pipo-v1"
+      },
+      "metricas": {
+        "heap_livre": 156984,
+        "heap_minimo": 125692,
+        "maior_bloco_livre": 106484,
+        "passos": 3961,
+        "passos_descartados": 0,
+        "quadros_gerados": 0,
+        "quadros_entregues": 0,
+        "falhas_envio": 0,
+        "fps_quadro": 0,
+        "amostras_sensor": 565,
+        "amostras_validas": 0,
+        "sensor_invalidas": 565,
+        "episodios_sem_sinal": 0,
+        "transicoes_perna": 0,
+        "latencia_transicao_ms": 0,
+        "latencia_transicao_max_ms": 0,
+        "tempo_perna_alta_ms": 0,
+        "maior_sustentacao_ms": 0,
+        "desafios_concluidos": 0,
+        "desafios_perfeitos": 0,
+        "peixes_coletados": 0,
+        "combo_maximo": 0,
+        "gates": 0,
+        "gaivotas": 0,
+        "canais": 0,
+        "canais_secos": 0,
+        "replays": 0,
+        "levantadas_livres": 0,
+        "fisica": {
+          "amostras": 38759,
+          "media_us": 0.659150132872365,
+          "max_us": 34
+        },
+        "sensor": {
+          "amostras": 38759,
+          "media_us": 1.6552800639851388,
+          "max_us": 39
+        },
+        "desenho": {
+          "amostras": 0,
+          "media_us": 0,
+          "max_us": 0
+        },
+        "http": {
+          "amostras": 4,
+          "media_us": 453342.5,
+          "max_us": 1778452
+        }
+      }
+    },
+    "latencia_ms": 31.69
+  },
+  "comandos_led": [
+    {
+      "modo_solicitado": "ligar",
+      "status": 200,
+      "modo_retornado": "ligar",
+      "led_ligado": true,
+      "latencia_ms": 44.37
+    },
+    {
+      "modo_solicitado": "desligar",
+      "status": 200,
+      "modo_retornado": "desligar",
+      "led_ligado": false,
+      "latencia_ms": 45.63
+    },
+    {
+      "modo_solicitado": "automatico",
+      "status": 200,
+      "modo_retornado": "automatico",
+      "led_ligado": false,
+      "latencia_ms": 36.6
+    }
+  ],
+  "navegador": {
+    "screenshot": "/home/gabrielhenri/projects/NEO-MOVA/docs/evidencias/2026-11-19-pipo/pipo-navegador.png",
+    "exit_code": 0,
+    "saida": "372585 bytes written to file /home/gabrielhenri/projects/NEO-MOVA/docs/evidencias/2026-11-19-pipo/pipo-navegador.png\n"
+  },
+  "erro": "A página Pipo, o painel de bancada ou o áudio não passaram na verificação."
+}

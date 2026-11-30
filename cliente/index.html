@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>NEO MOVA • ESP32</title><link rel="stylesheet" href="estilo.css"></head>
+<body><a class="salto" href="#painel">Pular para os controles</a><main>
+<header><span class="etiqueta">TERMINAL HTTP / ESP32</span><h1>NEO <em>MOVA</em></h1><p>Quebra-blocos controlado por distância.</p></header>
+<p id="conexao" role="status">Conectando ao ESP32…</p>
+<div class="layout"><section class="tela" aria-label="Vídeo recebido da placa"><canvas id="video" width="320" height="224" aria-label="Quadro do jogo produzido pelo ESP32"></canvas><p id="quadroEstado" role="status">Aguardando quadro da placa.</p><div class="placar"><span id="fase">Estado desconhecido</span><span id="pontos">Pontos —</span><span id="vidas">Vidas —</span><span id="combo">Combo —</span></div></section>
+<section id="painel" tabindex="-1"><h2>Painel da placa</h2><p id="sensor">Sensor: desconhecido</p><p id="led">LED: desconhecido</p><p class="ajuda">Mova o alvo entre 10 e 60 cm do sensor. Mouse e teclado não movem a raquete neste cliente.</p>
+<h3>Partida</h3><div class="botoes"><button data-rota="sessao" data-valor="iniciar" disabled>Iniciar</button><button data-rota="sessao" data-valor="pausar" disabled>Pausar</button><button data-rota="sessao" data-valor="retomar" disabled>Retomar</button></div>
+<h3>LED</h3><div class="botoes"><button data-rota="led" data-valor="ligar" disabled>Ligar</button><button data-rota="led" data-valor="desligar" disabled>Desligar</button><button data-rota="led" data-valor="automatico" disabled>Automático</button></div><p class="ajuda">LED manual pausa a partida. Retomar restaura o automático.</p><p id="comando" role="status">Comandos aguardam confirmação da placa.</p><button id="logs">Baixar logs da placa</button>
+</section></div><details><summary>Métricas recebidas</summary><pre id="metricas">Aguardando dados.</pre></details><footer>Sem simulação e sem movimento interpolado. Logs e partida são voláteis. Perder conexão não confirma pausa.</footer>
+</main><script src="cliente.js"></script></body></html>

@@ -1,0 +1,6 @@
+{
+  "entradaReal": true,
+  "led": "modo ligar · saída comandada LIGADA · conferir LED físico",
+  "sensor": "SEM ECO VÁLIDO · distância indisponível · última amostra 24 ms",
+  "servidor": "Conectado · ESP32 via USB"
+}

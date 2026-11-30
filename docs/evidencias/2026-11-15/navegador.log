@@ -1,0 +1,2 @@
+Página embarcada sem recursos externos aprovada.
+Chromium: prévia desktop/mobile; cliente HTTP fictício; início, LED manual, retomada, sensor inválido, quadro truncado, rejeição, desconexão, reboot e pausa por blur aprovados. Sem overflow horizontal a 390px. Um quadro em voo. Sem erros JS.

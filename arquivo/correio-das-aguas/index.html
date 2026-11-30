@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#163c36">
+  <title>NEO MOVA — Correio das Águas</title>
+  <link rel="stylesheet" href="estilo.css">
+  <script defer src="simulador.js"></script>
+  <script defer src="cenario.js"></script>
+  <script defer src="pagina.js"></script>
+</head>
+<body>
+  <header class="cabecalho">
+    <a class="marca" href="#inicio" aria-label="NEO MOVA início"><span class="simbolo">≈</span><span>NEO<span class="marca-fina"> MOVA</span><small>MOVIMENTO QUE CONECTA</small></span></a>
+    <nav aria-label="Navegação principal"><a href="#inicio">Jogar</a><a href="#bancada">Bancada</a><a href="#plano">O projeto <span>↗</span></a></nav>
+    <span class="selo"><i></i> Protótipo local</span>
+  </header>
+  <main id="inicio">
+    <section class="introducao"><div><p class="sobretitulo">01 / UMA NOVA VIAGEM</p><h1>Pequenos movimentos.<br><em>Boas entregas.</em></h1><p>Conduza seu barco pelas águas da vila.<br>Aproxime, navegue e deixe uma carta pelo caminho.</p></div><div class="nota-intro"><span>✳</span><p>Um sensor.<br>Um barco.<br>Cinco encontros.</p></div></section>
+    <div class="area-principal">
+      <section class="jogo" aria-label="Jogo Correio das Águas">
+        <div class="titulo-jogo"><div><span class="ponto"></span> CORREIO DAS ÁGUAS</div><span>EDIÇÃO 01 — VILA DO SOL</span></div>
+        <div class="palco">
+          <canvas id="cenario" width="1100" height="650" aria-label="Canal em perspectiva com barco, casas e cartas entregues automaticamente"></canvas>
+          <div class="hud"><span id="estado-jogo">Pronto para partir</span><span><strong id="entregas">0</strong> / 5 cartas <b>✉</b></span></div>
+          <div class="convite" id="convite"><span class="etiqueta">CORREIO DAS ÁGUAS</span><h2>A vila espera<br>por você.</h2><p>Cinco cartas. Um caminho tranquilo.</p><button id="partir" class="botao amarelo">Começar viagem <span>→</span></button></div>
+          <div class="mensagem-jogo" id="mensagem-jogo" role="status" hidden></div>
+          <div class="legenda-simulacao">PRÉVIA SIMULADA · SEM ESP32 CONECTADO</div>
+        </div>
+        <div class="rodape-jogo"><div><span class="icone-bussola">↗</span><div><strong id="orientacao">Seu movimento leva a próxima carta.</strong><small>Entre na faixa de 10 a 60 cm para navegar.</small></div></div><button class="botao discreto" id="pausar" disabled>Pausar</button></div>
+        <div class="linha-progresso" role="progressbar" aria-label="Percurso concluído" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progresso"><span></span></div>
+      </section>
+      <aside class="controle" aria-labelledby="titulo-controle">
+        <p class="sobretitulo claro">VOCÊ NO COMANDO</p><h2 id="titulo-controle">Experimente<br>o movimento.</h2><p class="descricao-controle">Nesta prévia, sua mão no controle substitui o sensor de distância.</p>
+        <div class="distancia"><span id="distancia-valor">85</span><span>cm<small>DISTÂNCIA SIMULADA</small></span></div>
+        <label class="sr-only" for="distancia">Distância simulada em centímetros</label><input id="distancia" type="range" min="5" max="100" value="85"><div class="escala"><span>5 cm · perto</span><span>longe · 100 cm</span></div>
+        <div class="presenca" id="presenca"><i></i><span>Alvo fora da faixa</span></div>
+        <button id="segurar" class="botao amarelo largo">Segure para aproximar <span>↓</span></button><p class="dica">Ou segure <kbd>Espaço</kbd> fora dos campos.<br>Solte para o barco parar.</p>
+        <div class="separador"></div><label class="alternador"><span>Simular falha do sensor<small>Sem eco, o barco para.</small></span><input id="falha" type="checkbox" role="switch"></label>
+        <div class="ficha"><span>DESTINO</span><strong>Vila do Sol</strong><span>OBJETIVO</span><strong>5 cartas entregues</strong></div>
+      </aside>
+    </div>
+    <section class="bancada" id="bancada">
+      <div class="titulo-secao"><div><p class="sobretitulo">02 / POR DENTRO DO MOVIMENTO</p><h2>A bancada, à vista.</h2></div><span class="aviso">Todos os dados abaixo são simulados.</span></div>
+      <div class="cartoes">
+        <article class="cartao"><span class="numero">01</span><h3>Sensor de distância</h3><strong class="leitura" id="leitura">85,0 <small>cm</small></strong><p id="sensor-status">Leitura simulada válida</p><span class="chip">HC-SR04 · TRIG 13 / ECHO 26</span></article>
+        <article class="cartao"><span class="numero">02</span><h3>Atuador LED</h3><div class="leitura led-leitura"><i id="led"></i><span id="led-estado">Desligado</span></div><div class="botoes-led" aria-label="Comandos do LED simulado"><button data-led="ligar">Ligar</button><button data-led="desligar">Desligar</button><button data-led="automatico" aria-pressed="true">Automático</button></div><p id="led-modo">Modo automático · acompanha o barco</p></article>
+        <article class="cartao"><span class="numero">03</span><h3>Estado do sistema</h3><strong class="leitura menor">Simulador local</strong><p>Nenhuma requisição ao ESP32.</p><span class="chip">DESTINO FUTURO: HTTP · PORTA 80</span></article>
+      </div>
+      <div class="console"><div class="console-titulo"><span><i></i> Registro de eventos <small>ORIGEM: SIMULADOR JS</small></span><button id="baixar">Baixar log ↓</button></div><pre id="logs" tabindex="0" aria-label="Logs simulados, mais recentes primeiro"></pre><div class="console-rodape"><span>Até 100 eventos em memória · apagados ao recarregar</span><span id="contador-log">0 eventos</span></div></div>
+    </section>
+    <section class="plano" id="plano"><div><p class="sobretitulo">03 / DO PROTÓTIPO À PLACA</p><h2>Pequeno por dentro.<br><em>Completo no que importa.</em></h2><p>O NEO MOVA preserva a ideia do correio e o hardware do MOVA. A nova versão nasce com uma única atividade e um caminho claro até o ESP32.</p><a class="link-plano" href="PLANO.md">Ler o plano técnico completo ↗</a></div><ol class="etapas"><li class="atual"><span>01</span><div><strong>Experimentar no computador</strong><p>Jogo, distância e LED simulados. Código simples, sem instalação.</p><small>VOCÊ ESTÁ AQUI</small></div></li><li><span>02</span><div><strong>Levar as regras ao ESP32</strong><p>Sensor, posição, entregas e logs passam a ser calculados na placa.</p></div></li><li><span>03</span><div><strong>Conectar e comprovar</strong><p>Interface servida pelo ESP, comandos HTTP e demonstração com hardware real.</p></div></li></ol></section>
+  </main>
+  <footer><span>NEO MOVA <span class="muted">/ Correio das Águas</span></span><span>Feito para mover. Simples para explicar.</span><a href="README.md">Como executar ↗</a></footer>
+</body>
+</html>

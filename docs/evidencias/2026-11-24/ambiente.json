@@ -1,0 +1,13 @@
+{
+  "data": "2026-11-24T15:42:10.191415-03:00",
+  "placa": "ESP32-D0WD-V3 rev 3.1",
+  "cristal_mhz": 40,
+  "porta": "/dev/ttyUSB0",
+  "ssid": "NEO-MOVA",
+  "ip": "192.168.4.1",
+  "baseline": "baseline/verificacao-http.json",
+  "github_consultado": "https://github.com/GabrielkHenrique/MOVA",
+  "github_conteudo": "árvore pública consultada não contém versão NEO-MOVA/Pipo",
+  "backup_460800": "falhou transferência; não gerou backup completo",
+  "backup_115200": "em andamento"
+}
