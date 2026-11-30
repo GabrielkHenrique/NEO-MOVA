@@ -6,6 +6,8 @@ Jogo web original do Pipo controlado por uma perna e servido pelo ESP32. A placa
 
 [Manual completo de estudo e defesa (PDF, 23 páginas)](docs/Manual-completo-NEO-MOVA-rede-e-defesa.pdf) · [versão HTML](docs/Manual-completo-NEO-MOVA-rede-e-defesa.html)
 
+[Dossiê de evidências para a banca](docs/evidencias/README.md) · [inventário dos arquivos publicados](docs/evidencias/INVENTARIO.md)
+
 ## Revisão de 24/11/2026
 
 A versão revisada inclui marca MOVA/Pipo visível, acesso direto ao painel de bancada e tratamento de timeout/reconexão do sensor. O modo servido pela placa aguarda leitura real antes de aceitar movimentos. Consulte a [auditoria atual](docs/AUDITORIA-2026-11-24.md) e o [relatório explicativo em PDF](docs/PROJETO-TDE-2026-11-24.pdf).
